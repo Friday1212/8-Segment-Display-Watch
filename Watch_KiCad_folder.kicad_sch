@@ -1,0 +1,1087 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "b8b2d52b-c6d0-4132-b04a-f5b1ca2cccd4")
+	(paper "A2")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 243.84 288.29) (xy 267.97 288.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0012f6af-88c2-43ff-978b-cae955103b1e")
+	)
+	(wire
+		(pts
+			(xy 243.84 265.43) (xy 267.97 265.43)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "080b64b7-4531-4c83-8500-060dd307c1a9")
+	)
+	(wire
+		(pts
+			(xy 243.84 236.22) (xy 267.97 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c0299a1-946c-475b-86b8-67c1dd02e55b")
+	)
+	(wire
+		(pts
+			(xy 243.84 293.37) (xy 267.97 293.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2419ce15-ffbd-4cdd-882b-6f24679b1b2f")
+	)
+	(wire
+		(pts
+			(xy 243.84 257.81) (xy 267.97 257.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d0f7223-e046-476a-b2d9-b37cbbcdf659")
+	)
+	(wire
+		(pts
+			(xy 243.84 255.27) (xy 267.97 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e4a95a6-6005-4894-9d07-b0c3e5aeccde")
+	)
+	(wire
+		(pts
+			(xy 243.84 245.11) (xy 267.97 245.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2fadbe18-be6c-4357-9332-ca36963372dc")
+	)
+	(wire
+		(pts
+			(xy 243.84 316.23) (xy 267.97 316.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3189d6cd-f8be-4592-b2bf-df5f716735b9")
+	)
+	(wire
+		(pts
+			(xy 243.84 270.51) (xy 267.97 270.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4048c462-b284-4492-b7a7-1e3babd01c80")
+	)
+	(wire
+		(pts
+			(xy 243.84 278.13) (xy 267.97 278.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ab0ce62-d944-4aa4-8f31-4371489033fe")
+	)
+	(wire
+		(pts
+			(xy 243.84 290.83) (xy 267.97 290.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5097642c-31df-4afe-967d-d4dc22f50c2f")
+	)
+	(wire
+		(pts
+			(xy 243.84 298.45) (xy 267.97 298.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54f8d918-fc11-4da5-a9e7-74f697a79013")
+	)
+	(wire
+		(pts
+			(xy 243.84 318.77) (xy 267.97 318.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "579a6090-4c66-40f6-b599-31bc1ec48b50")
+	)
+	(wire
+		(pts
+			(xy 243.84 321.31) (xy 267.97 321.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57a301b7-1d51-40ed-bf3a-3735ff001fc9")
+	)
+	(wire
+		(pts
+			(xy 243.84 295.91) (xy 267.97 295.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bbdba78-7bfc-416f-ac06-b6ed6502b57c")
+	)
+	(wire
+		(pts
+			(xy 243.84 280.67) (xy 267.97 280.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "61d0f370-cd3a-43ec-8c96-fdbc996bcd2b")
+	)
+	(wire
+		(pts
+			(xy 243.84 267.97) (xy 267.97 267.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64821491-c435-41c4-a19a-d1a6705d4616")
+	)
+	(wire
+		(pts
+			(xy 243.84 306.07) (xy 267.97 306.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "685fd84e-0ea2-4e0f-a906-d5a9f6d6c27a")
+	)
+	(wire
+		(pts
+			(xy 243.84 247.65) (xy 267.97 247.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f9abc23-173b-4c06-a730-6001e1bd14ce")
+	)
+	(wire
+		(pts
+			(xy 243.84 275.59) (xy 267.97 275.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ed32c4e-2baf-4ea8-bfc0-ef502cb7643a")
+	)
+	(wire
+		(pts
+			(xy 243.84 238.76) (xy 267.97 238.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "875e141c-4908-4a48-adf6-ccb78b359a65")
+	)
+	(wire
+		(pts
+			(xy 243.84 250.19) (xy 267.97 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "918027c9-6345-4db4-af1a-6db92bdb5a44")
+	)
+	(wire
+		(pts
+			(xy 243.84 229.87) (xy 267.97 229.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92400eff-4746-4324-882d-f87021359b9c")
+	)
+	(wire
+		(pts
+			(xy 243.84 260.35) (xy 267.97 260.35)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e0e8e07-0674-4b3c-97c6-a4879705a576")
+	)
+	(wire
+		(pts
+			(xy 243.84 285.75) (xy 267.97 285.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a533b4e2-002d-46ad-9f72-75ba5df31f9b")
+	)
+	(wire
+		(pts
+			(xy 243.84 241.3) (xy 267.97 241.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7a56e91-5e50-4367-874f-95a183c1da6e")
+	)
+	(wire
+		(pts
+			(xy 243.84 311.15) (xy 267.97 311.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bac04eb1-abc8-4e97-b881-41a17de58440")
+	)
+	(wire
+		(pts
+			(xy 243.84 300.99) (xy 267.97 300.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bfd766cd-8fec-46dc-8c99-54a0d90e3ddc")
+	)
+	(wire
+		(pts
+			(xy 243.84 273.05) (xy 267.97 273.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da3ee7a1-ed84-4cdf-8a62-ffdb79f2f8aa")
+	)
+	(wire
+		(pts
+			(xy 243.84 313.69) (xy 267.97 313.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dac4bc97-4a53-415d-a8a4-50c76504b20e")
+	)
+	(wire
+		(pts
+			(xy 243.84 252.73) (xy 267.97 252.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e76b6abb-cf8c-48d3-ac10-e6f22062af5c")
+	)
+	(wire
+		(pts
+			(xy 243.84 308.61) (xy 267.97 308.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0d162d8-9ada-4075-84b7-1b26b17ddeeb")
+	)
+	(sheet
+		(at 129.54 223.52)
+		(size 114.3 101.6)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "315bf2e9-d257-48d5-83aa-62233bcee1d3")
+		(property "Sheetname" "Bottom of Board 2"
+			(at 129.54 222.8084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "bottom_of_board_2.kicad_sch"
+			(at 129.54 325.1596 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Enable Switch" input
+			(at 243.84 236.22 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "134c92ab-4e1c-429c-a14d-7b0b82fddc9d")
+		)
+		(pin "Select Button" input
+			(at 243.84 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "f3c7a060-afe6-4ea4-8674-efc583772884")
+		)
+		(pin "Increase Button" input
+			(at 243.84 241.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "a0014de4-8161-4124-bf33-5f2951c96aa8")
+		)
+		(pin "d1" output
+			(at 243.84 313.69 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1fdad0a3-c82b-48ad-93ca-e18894509db5")
+		)
+		(pin "b1" output
+			(at 243.84 308.61 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9424a61a-444a-4d2e-b8f7-d27e03bae81e")
+		)
+		(pin "e1" output
+			(at 243.84 316.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "6e34c8b9-eb02-4883-9105-b24dfe935c31")
+		)
+		(pin "c1" output
+			(at 243.84 311.15 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "99dc6bd0-9629-41c6-8f48-9f28835f3ff6")
+		)
+		(pin "a1" output
+			(at 243.84 306.07 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "e2bacc39-238b-498a-aeb4-740a1b2c6570")
+		)
+		(pin "f1" output
+			(at 243.84 318.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "9e5284db-2205-463d-86e2-8cf72e5f99dc")
+		)
+		(pin "g1" output
+			(at 243.84 321.31 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "1380d197-796c-4b8f-bdd8-31916e4c0e6a")
+		)
+		(pin "d3" output
+			(at 243.84 273.05 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "317f43c3-cdd1-4297-bd5f-a304e7051bde")
+		)
+		(pin "e3" output
+			(at 243.84 275.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "cdc4030f-da3b-4222-ae54-5366c159ec64")
+		)
+		(pin "c3" output
+			(at 243.84 270.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "774fd26e-f6f3-4b82-8a93-c0bb25781b89")
+		)
+		(pin "g3" output
+			(at 243.84 280.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "7e90a244-4aa7-4750-9a42-456b2fe53679")
+		)
+		(pin "f3" output
+			(at 243.84 278.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "73325d0a-23d6-4687-a025-2a19719b5a11")
+		)
+		(pin "a2" output
+			(at 243.84 285.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2b4b260c-3784-4bec-ac34-150d40168c88")
+		)
+		(pin "c2" output
+			(at 243.84 290.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "0e6faca0-fe84-4d91-beb8-c40d8d6d1ff9")
+		)
+		(pin "d2" output
+			(at 243.84 293.37 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "45e0eda6-0edd-4782-8237-cb71cc73f334")
+		)
+		(pin "f2" output
+			(at 243.84 298.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "60820a67-162a-4ced-bb64-341665ae896d")
+		)
+		(pin "e2" output
+			(at 243.84 295.91 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "eb7c57dc-9eb7-4769-b939-53665d49533b")
+		)
+		(pin "b2" output
+			(at 243.84 288.29 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "ca31de4a-2c18-4d63-b970-e7187267e0bd")
+		)
+		(pin "g2" output
+			(at 243.84 300.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "14197db9-94f4-4e8c-8e6c-248b1cb6e9a2")
+		)
+		(pin "a3" output
+			(at 243.84 265.43 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "b1e42160-1ccd-495c-8e35-1d7ee7c3f8f8")
+		)
+		(pin "b3" output
+			(at 243.84 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "091b348c-e870-41b1-ae33-b86ea6b1ff5f")
+		)
+		(pin "b4" output
+			(at 243.84 247.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "2605a532-94b8-4945-a429-90c67b6a97af")
+		)
+		(pin "d4" output
+			(at 243.84 252.73 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "556e0c99-9ab9-4324-8df5-c90879be434f")
+		)
+		(pin "a4" output
+			(at 243.84 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "3697b9ba-9450-450e-9904-4c4cea111c78")
+		)
+		(pin "e4" output
+			(at 243.84 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "5f94f92a-81c0-4d1b-9076-7611f0c847cb")
+		)
+		(pin "f4" output
+			(at 243.84 257.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "85bff153-8be1-4009-9a98-d934fa0ef480")
+		)
+		(pin "c4" output
+			(at 243.84 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "60d7ef33-f8af-488f-9af3-4af06523ef69")
+		)
+		(pin "g4" output
+			(at 243.84 260.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "fe8bff5b-854d-49bd-9ad8-cf7f496a1530")
+		)
+		(pin "1{slash}60 Hz CLK" input
+			(at 243.84 229.87 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+			(uuid "de0716a1-60a0-4b90-b715-8a2a58abbfce")
+		)
+		(instances
+			(project "Watch_KiCad_folder"
+				(path "/b8b2d52b-c6d0-4132-b04a-f5b1ca2cccd4"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 267.97 223.52)
+		(size 114.3 100.33)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b905f28b-c0ac-4dcb-9c28-455e316a2029")
+		(property "Sheetname" "Top of Board 2"
+			(at 267.97 222.8084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "top_of_board_2.kicad_sch"
+			(at 267.97 325.0346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "Enable Switch" output
+			(at 267.97 236.22 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "6b14fd6e-b6e0-433d-8e0b-7e7eecbaf5cc")
+		)
+		(pin "Select Button" output
+			(at 267.97 238.76 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "febc9165-1c60-4a02-813d-8a20c875db04")
+		)
+		(pin "Increase Button" output
+			(at 267.97 241.3 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "87b32efb-5c40-47fc-b47d-7fec804c01b7")
+		)
+		(pin "b4" input
+			(at 267.97 247.65 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "884cdca5-8ed4-423c-9c3a-04c354739076")
+		)
+		(pin "c4" input
+			(at 267.97 250.19 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "07b2ae10-c305-4921-a1e8-651eac1fc021")
+		)
+		(pin "f4" input
+			(at 267.97 257.81 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "27eb4e1f-311e-454c-b3ba-da79e3049a74")
+		)
+		(pin "d4" input
+			(at 267.97 252.73 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "6a92e157-495f-41ac-a9e6-f574d2da212c")
+		)
+		(pin "e4" input
+			(at 267.97 255.27 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "ce50082b-7c52-4e8d-b9e8-ea4976652c34")
+		)
+		(pin "a4" input
+			(at 267.97 245.11 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "45455353-8e3d-43d8-9325-4b34d04963a5")
+		)
+		(pin "g4" input
+			(at 267.97 260.35 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "7df04a41-146b-4f3f-8438-1e8ef1ee3005")
+		)
+		(pin "a3" input
+			(at 267.97 265.43 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "92952d45-4aac-4969-a407-f53b651fec86")
+		)
+		(pin "b3" input
+			(at 267.97 267.97 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "ecd7af8e-8c85-468e-9d5b-99a74ddb7ca3")
+		)
+		(pin "c3" input
+			(at 267.97 270.51 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "971a7466-05f3-4469-9e84-924c98a5e4e4")
+		)
+		(pin "f3" input
+			(at 267.97 278.13 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "8387c892-9116-4a18-befa-cad870f7bada")
+		)
+		(pin "d3" input
+			(at 267.97 273.05 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "ae9caa4a-f5a9-4b11-9b5f-6c1016faa656")
+		)
+		(pin "e3" input
+			(at 267.97 275.59 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "1bd2e0d1-ed36-48ef-a78a-e30a88015d54")
+		)
+		(pin "g3" input
+			(at 267.97 280.67 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "be95512f-c649-4a7d-9b0a-23124e7e2574")
+		)
+		(pin "d1" input
+			(at 267.97 313.69 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "5f165ca5-6020-4a1a-8d7f-35c919a57c2c")
+		)
+		(pin "f1" input
+			(at 267.97 318.77 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "50cc97cd-8350-4d6a-88d5-fe7fcc8386f8")
+		)
+		(pin "e1" input
+			(at 267.97 316.23 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "5d8a3dc9-9d34-40ea-bf21-8b0ab3315d5a")
+		)
+		(pin "g1" input
+			(at 267.97 321.31 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "84840b8f-9460-4977-9dcd-e65f937e13bd")
+		)
+		(pin "b1" input
+			(at 267.97 308.61 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "9b685190-5c45-49b9-8116-e456bf1780e9")
+		)
+		(pin "a1" input
+			(at 267.97 306.07 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "9f1efdfc-c294-49cd-9a4b-31cf2a896cab")
+		)
+		(pin "c1" input
+			(at 267.97 311.15 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "6a238df0-faf4-4187-8757-5b7fe705d5eb")
+		)
+		(pin "e2" input
+			(at 267.97 295.91 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "775c1007-8a6a-4929-9e13-516671e403f8")
+		)
+		(pin "c2" input
+			(at 267.97 290.83 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "032355c0-4590-409b-9745-d2b54557bbcc")
+		)
+		(pin "d2" input
+			(at 267.97 293.37 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "e4a161f3-4020-4698-81ba-7e45f51288fe")
+		)
+		(pin "f2" input
+			(at 267.97 298.45 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "175b8a40-3655-4df2-984e-8bd1a4f2c800")
+		)
+		(pin "g2" input
+			(at 267.97 300.99 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "6352b60a-7404-4c31-bbfa-237e3905e366")
+		)
+		(pin "a2" input
+			(at 267.97 285.75 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "b33e51fb-108f-4632-b8ef-2c77f476281e")
+		)
+		(pin "b2" input
+			(at 267.97 288.29 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "09916133-f965-41b2-aa49-f8acfbc5078a")
+		)
+		(pin "1{slash}60 Hz CLK" input
+			(at 267.97 229.87 180)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+			(uuid "a3fd98ff-f6cc-4103-8df4-176ef80bf7ac")
+		)
+		(instances
+			(project "Watch_KiCad_folder"
+				(path "/b8b2d52b-c6d0-4132-b04a-f5b1ca2cccd4"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 193.04 134.62)
+		(size 114.3 69.85)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e4998c64-803a-4f9d-bed6-1fb1bcf59463")
+		(property "Sheetname" "Top of Board 1"
+			(at 193.04 133.9084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "top_of_board_1.kicad_sch"
+			(at 193.04 205.0546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Watch_KiCad_folder"
+				(path "/b8b2d52b-c6d0-4132-b04a-f5b1ca2cccd4"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
